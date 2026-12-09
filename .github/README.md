@@ -26,7 +26,7 @@
   <a href="#updating">Updating</a> •
   <a href="#downloads">Downloads</a> •
   <a href="#features">Features</a> •
-  <a href="#wiki">Wiki</a> •
+  <a href="https://chatadditions.github.io/">Documentation</a> •
   <a href="#contributing">Contributing</a> •
   <a href="#credits">Credits</a>
 </p>
@@ -76,8 +76,8 @@ Rich API capabilities allow the system to connect any functionality (work with p
 - User-friendly logging system with good customization;
 - Up-to-date support and updates.
 
-## Wiki
-Do you **need some help**? Check the _articles_ from the [wiki](https://github.com/ChatAdditions/ChatAdditions_AMXX/wiki).
+## Documentation
+Visit the [ChatAdditions documentation](https://chatadditions.github.io/) for tutorials, server administration guides, configuration references, and explanations. The docs are also available [in Russian](https://chatadditions.github.io/ru/).
 
 ## Contributing
 Got **something interesting** you'd like to **share**? Learn about [contributing](CONTRIBUTING.md).
