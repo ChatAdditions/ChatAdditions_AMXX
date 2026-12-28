@@ -56,6 +56,7 @@ public plugin_init() {
 
 public _OnConfigsExecuted() {
     g_tuple = SQL_MakeDbTuple(pgb_storage_host, pgb_storage_user, pgb_storage_pass, pgb_storage_dbname)
+    SQL_SetCharset(g_tuple, "utf8")
 
     Storage_Create()
 }
