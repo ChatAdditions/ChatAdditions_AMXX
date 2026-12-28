@@ -56,6 +56,7 @@ public plugin_init() {
 
 public _OnConfigsExecuted() {
     g_tuple = SQL_MakeDbTuple(ca_storage_host, ca_storage_user, ca_storage_pass, ca_storage_dbname)
+    SQL_SetCharset(g_tuple, "utf8")
 
     Storage_Create()
 }
